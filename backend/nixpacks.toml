@@ -1,0 +1,7 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "description": "Beat Marketplace API",
+  "name": "beat-marketplace-backend"
+}

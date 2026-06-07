@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "rewrites": [
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://SEU-BACKEND.up.railway.app/uploads/:path*"
+    }
+  ]
+}
